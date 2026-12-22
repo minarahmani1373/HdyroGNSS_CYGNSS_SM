@@ -1,1 +1,1 @@
-# HdyroGNSS_CYGNSS_SM
+# CYGNSS_SM automimic download
